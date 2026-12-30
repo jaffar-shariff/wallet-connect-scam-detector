@@ -1,42 +1,16 @@
 # Wallet-Connect Scam Detector
 
-**Overview**
-Wallet-Connect Scam Detector is a cybersecurity tool designed to scan crypto-related websites for backend scripts that may facilitate wallet-draining scams. It detects suspicious JavaScript patterns commonly used in malicious wallet-drainer attacks and provides a risk score with detailed findings.
+**Live demo: [wallet-connect-scam-detector.streamlit.app](https://wallet-connect-scam-detector.streamlit.app/)**
 
-This project aligns with the 2nd Thales GenTech India Hackathon Cybersecurity theme, aiming to protect India’s digital space and enhance trust in crypto transactions.
+Scans crypto-related websites for JavaScript patterns used in wallet-drainer scams — unlimited token approvals, suspicious wallet-access requests, private-key exposure — and returns a clear risk badge (**Safe / Suspicious / Scam**) with the findings behind it.
 
-**Features**
-- Scans both inline and external JavaScript scripts on websites.
-- Detects patterns like unlimited token approvals, wallet access requests, and private key exposes.
-- Provides a clear risk badge: Safe, Suspicious, or Scam.
-- Displays a detailed list of detected suspicious scripts with reasons.
-- Built with open-source Python libraries: Streamlit, Requests, BeautifulSoup, and Pandas.
+Built for the Thales GenTech India Hackathon cybersecurity theme. Python · Streamlit · Requests · BeautifulSoup · Pandas.
 
-**Setup & Run**
-1. Install Python 3.7+ and pip.
-2. Install dependencies:
-   ```
-   pip install streamlit requests beautifulsoup4 pandas
-   ```
-3. Run the app:
-   ```
-   streamlit run app.py
-   ```
-4. Open the shown localhost URL in your browser.
-5. Enter the URL of the website to scan and view results.
+## Run locally
+```bash
+pip install streamlit requests beautifulsoup4 pandas
+streamlit run app.py
+```
+Python 3.10+ recommended. Then enter any website URL to scan.
 
-** Access the app in your browser at `http://localhost:8501`**
-
-**Usage**
-- Enter any website URL in the scan input box.
-- The tool will analyze its scripts for suspicious patterns.
-Try the app live on > https://wallet-connect-scam-detector.streamlit.app/
-
-FIY
-Contributions and feedback are welcome! Feel free to open issues or pull requests.
-
----
-
-### Contribution & License
-This project is open-source and free to use for educational and cybersecurity awareness purposes.
-Thanks for exploring Wallet-Connect Scam Detector!
+Contributions and feedback welcome — open an issue or PR.
